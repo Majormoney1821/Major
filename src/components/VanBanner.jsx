@@ -1,16 +1,17 @@
 
 function VanBanner() {
   return (
-    <section className="relative h-[700px] w-full overflow-hidden md:h-[1000px]">
+    <section className="relative h-[350px] w-full overflow-hidden sm:h-[450px] md:h-[650px] lg:h-[850px] xl:h-[1000px]">
 
       {/* Full Section Van Image */}
       <img
         src="/images/img/newabout.png"
         alt="Foko Removals Van"
+        loading="lazy"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
-      {/* Optional Dark Overlay */}
+      {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/10"></div>
 
     </section>
